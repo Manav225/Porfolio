@@ -1,0 +1,811 @@
+[33mcommit 81e112906e53f5c915f56017a4d270abdb7be51f[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m
+Author: Manav225 <manavsarang55@gmail.com>
+Date:   Sun Nov 9 22:38:16 2025 +0530
+
+    Updated README.md
+
+[33mcommit a730e26cd2fee326bf631484b1f4b580cdbf2a62[m[33m ([m[1;31morigin/master[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Fri Jan 22 11:48:42 2021 -1000
+
+    add jekyll cache
+
+[33mcommit e2b8a5022ecd952e9dc7ede5f8656242b428030e[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Fri Jan 5 13:54:43 2018 -1000
+
+    Fix dates.
+
+[33mcommit 1f690a9bf11040a74ed51dd85ab2c57ff33fdf13[m
+Merge: 21d2d48 811ed92
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Sun Dec 3 06:48:48 2017 -1000
+
+    Merge branch 'gh-pages'
+
+[33mcommit 811ed92e9b35bf3c89a956cbf4b6319c3e4fb152[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Sun Dec 3 06:48:34 2017 -1000
+
+    Specify rouge theme in _config.ml.
+
+[33mcommit f9a4bb0669e546492ec379fd6e2e5f67900e7d06[m
+Merge: 9f2307d 21d2d48
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Sun Dec 3 06:29:37 2017 -1000
+
+    Merge branch 'master' into gh-pages
+
+[33mcommit 21d2d4835d52e47102720b1dbfa516438c8f9708[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Sun Dec 3 06:29:24 2017 -1000
+
+    Add rouge style files and load in header so that syntax highlighting works.
+
+[33mcommit 9f2307d9074c5fdfdaeb8cd44d67fe87946282b0[m
+Merge: 47ed84a fb72a71
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Sun Dec 3 05:55:55 2017 -1000
+
+    Merge remote-tracking branch 'origin/gh-pages' into gh-pages
+
+[33mcommit 47ed84a6bfd94afcd59c1022064cf8603d8c7bde[m
+Merge: 6bf5d5a a67bba3
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Sun Dec 3 05:55:48 2017 -1000
+
+    Merge branch 'master' into gh-pages
+
+[33mcommit fb72a71c4f2fa52fd745b196e8480cfb179d8744[m
+Merge: 6bf5d5a a67bba3
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Wed Apr 5 10:46:35 2017 -1000
+
+    Merge branch 'master' into gh-pages
+
+[33mcommit a67bba3e2eab5ad91f9ebb9fda18cd9590365825[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Wed Apr 5 10:45:22 2017 -1000
+
+    Make the bio header stackable
+
+[33mcommit 6bf5d5a0072ebbe62226a9399a133271fdcc6662[m
+Merge: 01357d2 0ef5ebe
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Sat Jan 7 10:28:40 2017 -1000
+
+    Merge branch 'master' into gh-pages
+
+[33mcommit 0ef5ebeb86d20ec5ca0198f775243ff18a85a6bf[m
+Merge: 4ff154f 01357d2
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Sat Jan 7 10:28:21 2017 -1000
+
+    Merge branch 'gh-pages'
+
+[33mcommit 01357d2a93e567929dd6e47f47e072984e558793[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Sat Jan 7 10:28:08 2017 -1000
+
+    Added padding to project bottom.
+
+[33mcommit e2efea836f26c27b5086a24450ff1ffba3bdf43a[m
+Merge: a4195bc 4ff154f
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Mon Oct 10 15:15:49 2016 -1000
+
+    Merge branch 'master' into gh-pages
+
+[33mcommit 4ff154f0779df3274a3a74b78d07a594c9a7ef8f[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Mon Oct 10 15:15:33 2016 -1000
+
+    Update semantic-ui to 2.2.4, add mail link to resume
+
+[33mcommit ca628c435651f587e87a4dcf433c8ec755906095[m
+Merge: d43a9b4 a4195bc
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Sat Oct 1 09:21:43 2016 -1000
+
+    Merge branch 'gh-pages'
+
+[33mcommit a4195bc34a8c6120a38c2257fefa1128f8c26af6[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Sat Oct 1 09:21:19 2016 -1000
+
+    Fix gitignore with *.iml
+
+[33mcommit a00ae47b556af38ac338c12b5f959c673effc296[m
+Merge: 4e65550 d43a9b4
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Wed Sep 21 07:28:07 2016 -1000
+
+    Merge branch 'master' into gh-pages
+
+[33mcommit d43a9b44e4aec7d42ef29702409dc4cce10c8841[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Wed Sep 21 07:27:30 2016 -1000
+
+    Add support for MathJax
+
+[33mcommit 4206f06d0de2765bb2b279992f95f466f21a9d87[m
+Merge: dcf755c 4e65550
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Thu Aug 18 07:28:14 2016 -1000
+
+    Merge branch 'gh-pages'
+
+[33mcommit 4e65550dc98cd7e0d33847b99dcf568aef0e8cd9[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Thu Aug 18 07:27:58 2016 -1000
+
+    Strip markdown from essay excerpts
+
+[33mcommit dcf755cc9c3b0ada7aa25bbaeb2c2d49040edeb4[m
+Merge: 6602cd4 be9c35e
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Tue Aug 16 07:32:54 2016 -1000
+
+    Merge branch 'gh-pages'
+
+[33mcommit be9c35eddb29d8e1a242d99b504b23c0c63bf6e3[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Tue Aug 16 07:32:40 2016 -1000
+
+    Title of page now includes essay or project title
+
+[33mcommit 04ada9e386827fa1ebce722cd651ca88c1020d58[m
+Merge: efa0688 6602cd4
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Fri Aug 12 08:52:41 2016 -1000
+
+    Merge branch 'master' into gh-pages
+
+[33mcommit 6602cd4d7797ab7f97532255b9d8e1e5c7b05469[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Fri Aug 12 08:52:29 2016 -1000
+
+    change paintbrush image
+
+[33mcommit 8dd86679bc47fb8cd7ec1253f5254c542d62a5dc[m
+Merge: d289de2 efa0688
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Fri Aug 12 08:49:50 2016 -1000
+
+    Merge branch 'gh-pages'
+
+[33mcommit efa0688952e553feaaf33a1cf53e1227a6319d35[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Fri Aug 12 08:49:31 2016 -1000
+
+    fix broken links
+
+[33mcommit d08a07390806dc274887483173de4aa4b23d21bd[m
+Merge: 7f8ef3d d289de2
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Fri Aug 12 08:48:08 2016 -1000
+
+    Merge branch 'master' into gh-pages
+
+[33mcommit d289de2831b675585c381f625bef1e43e8131727[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Fri Aug 12 08:47:45 2016 -1000
+
+    Adding images.
+
+[33mcommit 172799bc8a1a38a2d8795bff64f6d0f689b0d8e8[m
+Merge: 46ec588 7f8ef3d
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Fri Aug 12 08:14:05 2016 -1000
+
+    Merge branch 'gh-pages'
+
+[33mcommit 7f8ef3de010bff4987f62680d6ebe8af6faaf810[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Fri Aug 12 08:13:47 2016 -1000
+
+    Adding images and formatting examples
+
+[33mcommit 46ec5880738efe303179aad719b767d8bc302341[m
+Merge: 4150799 e76545c
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Thu Aug 11 11:02:26 2016 -1000
+
+    Merge branch 'gh-pages'
+
+[33mcommit e76545c9f18dc725052b165b8eaaf77656e8cdaf[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Thu Aug 11 11:02:11 2016 -1000
+
+    Implement support for draft essays and projects
+
+[33mcommit 415079994e4ad62d0d2de19534c428cf0bbd8046[m
+Merge: 7622010 b6fea6f
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Wed Aug 10 15:30:48 2016 -1000
+
+    Merge branch 'gh-pages'
+
+[33mcommit b6fea6fe715182c43484345fda9a654b1229a18b[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Wed Aug 10 15:30:01 2016 -1000
+
+    Adjust vertical adjustment on home page
+
+[33mcommit 76220104f8c5fe4fffd494735c69d36526543772[m
+Merge: 9b27d20 c73ca1e
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Wed Aug 10 15:21:49 2016 -1000
+
+    Merge branch 'gh-pages'
+
+[33mcommit c73ca1e3e2fdfd88500b909e53928cb40260bc4c[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Wed Aug 10 15:21:31 2016 -1000
+
+    Remove dash when start and end dates are empty strings.
+
+[33mcommit 22c9ea0bf225b2049d839deb03895ca2942f23db[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Mon Aug 8 17:23:22 2016 -1000
+
+    Also update gh-pages with the project and essay ui text container fix.
+
+[33mcommit 9b27d201dfefac06cd7ced5e59cf59010be51e8c[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Mon Aug 8 17:10:16 2016 -1000
+
+    Update essay and project pages to use 'text container'
+
+[33mcommit 6032f69dbe9d1519588902142b1fe257b6c731dc[m
+Merge: 4ba73af 39fad76
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Thu Jul 7 15:34:01 2016 -1000
+
+    Merge branch 'gh-pages'
+
+[33mcommit 39fad76b7df743e2e90114e3d4bb70a22efa7a60[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Thu Jul 7 15:33:45 2016 -1000
+
+    Add comment.
+
+[33mcommit 4ba73afe3e94e4eedba96d2b09bc12883a8d8682[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Thu Jul 7 15:32:59 2016 -1000
+
+    fixed menubar
+
+[33mcommit 8e035918823a9d55d6ed0883fe488d89cffeb429[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Thu Jul 7 15:31:59 2016 -1000
+
+    temp
+
+[33mcommit 5d41274d9f3556fe2fa2f50770bd360ce5dbad63[m
+Merge: c678013 637bc62
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Thu Jul 7 15:29:57 2016 -1000
+
+    Merge branch 'gh-pages'
+    
+    # Conflicts:
+    #       _includes/menubar.html
+
+[33mcommit 637bc621d15f896c50aeff056b802a5345018a1d[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Thu Jul 7 15:29:30 2016 -1000
+
+    add num projects and essays, provide card as link themes
+
+[33mcommit c67801398aec64f1136fbaa9525a6b971b36b7c5[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Wed Jul 6 13:36:53 2016 -1000
+
+    Conditional menubar added
+
+[33mcommit 7a9cca10ab86d85bc79fd835996448e0be5d61be[m
+Merge: 6aa326b 15ba96c
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Wed Jul 6 07:34:48 2016 -1000
+
+    Merge branch 'gh-pages'
+
+[33mcommit 15ba96ca7ab6257c15fa268e15244fc8aa7f69d9[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Wed Jul 6 07:34:34 2016 -1000
+
+    fix link.
+
+[33mcommit 6aa326b839a3834b7a83206bfb048587bdb96be3[m
+Merge: d2bbe7d 6cb1332
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Wed Jul 6 07:32:15 2016 -1000
+
+    Merge branch 'gh-pages'
+
+[33mcommit 6cb13323e38009ff0ecf0299df6f6d14f00ddda2[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Wed Jul 6 07:31:57 2016 -1000
+
+    Adding 404 custom page with site map.
+
+[33mcommit d2bbe7d8b21815b084907a1a2a59af05851d6f7e[m
+Merge: c3a508c 938a487
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Tue Jul 5 07:48:42 2016 -1000
+
+    Merge branch 'gh-pages'
+
+[33mcommit 938a48793d41037254428415bd8f4324c13140c0[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Tue Jul 5 07:47:49 2016 -1000
+
+    Adding back the header.
+
+[33mcommit c3a508c90971b9dace3ca6686df51e4fa92df7a5[m
+Merge: f15fe5c e6617b5
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Tue Jul 5 07:25:29 2016 -1000
+
+    Merge branch 'gh-pages'
+
+[33mcommit e6617b59ac51202789b99418c0a3c20517eebd8c[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Tue Jul 5 07:25:14 2016 -1000
+
+    minor fix
+
+[33mcommit f15fe5c29259404aa4ae957ed8e29826b503a45f[m
+Merge: 8c7e285 176ab3c
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Tue Jul 5 07:19:37 2016 -1000
+
+    Merge branch 'gh-pages'
+
+[33mcommit 176ab3c9c6d866191c1ffddf785a52d7e751d246[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Tue Jul 5 07:19:21 2016 -1000
+
+    Minor changes
+
+[33mcommit 8c7e2851f64a9d4479fdedf72789b63a213bb3fc[m
+Merge: e39a54f 7464c53
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Wed Jun 15 20:36:44 2016 -1000
+
+    Merge branch 'gh-pages'
+
+[33mcommit 7464c53b9c3134eeded7f8b5dc2e6a7fd5ca65ea[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Wed Jun 15 20:36:29 2016 -1000
+
+    Fixing spacing in awards.
+
+[33mcommit e39a54f7dec90a496be4c0bfab806b46ede955ea[m
+Merge: e441a31 b81ba25
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Wed Jun 15 12:56:51 2016 -1000
+
+    Merge branch 'gh-pages'
+
+[33mcommit b81ba2531b269e2dfd74d2d09a123a2c8a9cb05b[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Wed Jun 15 12:56:34 2016 -1000
+
+    Reset theme to 1.
+
+[33mcommit e441a31bdd131b6a132756d37bd0f41cc262f5bc[m
+Merge: a49325e 6f71162
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Wed Jun 15 11:42:01 2016 -1000
+
+    Merge branch 'gh-pages'
+
+[33mcommit 6f711622f423c6aed98863b82d020a768fe97020[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Wed Jun 15 11:41:46 2016 -1000
+
+    fix home theme 2
+
+[33mcommit a49325e3b9a69bf2851f52cacd7d5f7b7fdb2f73[m
+Merge: 49ad129 ad76c47
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Wed Jun 15 09:44:46 2016 -1000
+
+    Merge branch 'gh-pages'
+
+[33mcommit ad76c47d1605296d66310df34d324ec89819ddaa[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Wed Jun 15 09:44:31 2016 -1000
+
+    take out formatting from network spec
+
+[33mcommit 49ad1290d99074a0240ccc33616f7ee9f055531a[m
+Merge: 38e3715 0359124
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Wed Jun 15 08:29:39 2016 -1000
+
+    Merge branch 'gh-pages'
+
+[33mcommit 0359124dc5d2d75b576b1aadda638cd1b0d64676[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Wed Jun 15 08:28:31 2016 -1000
+
+    make github square
+
+[33mcommit a4e2f823c07df9fc3eb4bf817464ddbc971b3522[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Wed Jun 15 08:27:33 2016 -1000
+
+    Get rid of square
+
+[33mcommit 38e37153354cf6d50cb0b128b7f60e88b791c0f0[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Wed Jun 15 06:55:55 2016 -1000
+
+    Update _config.yml
+
+[33mcommit ecfd6756bae82fce9b9da5ae32a345e14cecef23[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Wed Jun 15 06:55:38 2016 -1000
+
+    Update _config.yml
+
+[33mcommit 5b3a2879a886473460cdf794c6f243728502699e[m
+Merge: 5252c13 c32fd48
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Tue Jun 14 16:10:05 2016 -1000
+
+    Merge branch 'gh-pages'
+
+[33mcommit c32fd483755296f0e12a355f9af2220bc63bb3e0[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Tue Jun 14 16:09:46 2016 -1000
+
+    Fixing link issue in projects and essays.
+
+[33mcommit 5252c13189fdb26969939d8d3fb00036f6602135[m
+Merge: 2d25e3d c9d2262
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Tue Jun 14 15:44:16 2016 -1000
+
+    Merge branch 'gh-pages'
+
+[33mcommit c9d22624d1d288d4437f44fc811800ca9a188292[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Tue Jun 14 15:43:58 2016 -1000
+
+    Making URLs into changemes
+
+[33mcommit 2d25e3dfe3e4d93f8ee815b0d7697040e30ce1e4[m
+Merge: 4b4ed4a 3114ec8
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Tue Jun 14 13:47:35 2016 -1000
+
+    Merge branch 'gh-pages'
+
+[33mcommit 3114ec8481fc0f6f32d565c4f0e225069a7f1c2a[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Tue Jun 14 13:46:09 2016 -1000
+
+    Update readme.
+
+[33mcommit 4b4ed4a216769f6eeb177bdbd291002dc95971ed[m
+Merge: 6ce01bd c7aacbc
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Tue Jun 14 13:41:08 2016 -1000
+
+    Merge branch 'gh-pages'
+
+[33mcommit c7aacbca78fc92153d049811a5131d22ca6f38a2[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Tue Jun 14 11:27:52 2016 -1000
+
+    fix config.yml
+
+[33mcommit 4e0ee2a7fbe66e264793d23b279689b10e336dc6[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Tue Jun 14 10:26:50 2016 -1000
+
+    template site done! ??
+
+[33mcommit a08b0c910da555396046f0c6c2726f0a85bfcc68[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Tue Jun 14 10:03:00 2016 -1000
+
+    template site done?
+
+[33mcommit ec914c6df0f43f07ad1e0a47d70cfa6a07955194[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Tue Jun 14 08:37:25 2016 -1000
+
+    Molly's resume is done
+
+[33mcommit b40888ebace4d79a93199e39b5d469fe9f69564e[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Tue Jun 14 07:32:31 2016 -1000
+
+    commit molly
+
+[33mcommit 7c18241c42262930b9cada9ac30bbb6142a86477[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Tue Jun 14 06:31:45 2016 -1000
+
+    skills and interests in the house
+
+[33mcommit 4c98af642f77e33db5672c04f78999ca2334f7a5[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Tue Jun 14 06:09:19 2016 -1000
+
+    Interests now happening
+
+[33mcommit 864a636cad1961a24f31972cd8f20bb635c326fb[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Mon Jun 13 19:58:16 2016 -1000
+
+    working on bio layout
+
+[33mcommit 0d6798b5535fd20bf9de765cf04b911e4cbedea2[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Mon Jun 13 14:19:44 2016 -1000
+
+    cleaning up for bio theme 2
+
+[33mcommit 7f2e850477bb583e91c8197feeebaa26d936bbaf[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Mon Jun 13 13:55:20 2016 -1000
+
+    essay page row theme completed
+
+[33mcommit d832788c8c76c30f0f3895541f119e265b43c5a0[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Mon Jun 13 13:35:20 2016 -1000
+
+    row-style projects theme
+
+[33mcommit 75b5e00cb79990355b27bc284a5e15e22f1dbb56[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Mon Jun 13 13:01:17 2016 -1000
+
+    OK, two column home style finished.
+
+[33mcommit d3c9bd23aa6cf6b9b7d461aa14788ffcb7fca510[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Mon Jun 13 07:25:02 2016 -1000
+
+    minor tweaks
+
+[33mcommit 171154a7034b5ddf4aa845d963544c9e3dc72175[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Mon Jun 13 07:20:46 2016 -1000
+
+    Configured for themes and user overrides of defaults.
+
+[33mcommit 6c50c8bcfe3909fbe164e28da445032f405c91aa[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Sun Jun 12 12:36:30 2016 -1000
+
+    Changed writings to essays
+
+[33mcommit 3aa4d11718a935853b57e4eba45a647f8fbf956c[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Sun Jun 12 12:30:19 2016 -1000
+
+    tweaks to layout
+
+[33mcommit 07af770df36705f252b365c64023ebe340c94e21[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Sun Jun 12 12:19:53 2016 -1000
+
+    Writings done.
+
+[33mcommit f3627a36c1b3fb42bad52e2722abdd69115a7b76[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Sun Jun 12 10:50:48 2016 -1000
+
+    implement projector for project pages.
+
+[33mcommit a2fc9315b827b816ed19163b71f5298b993753bb[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Sun Jun 12 08:51:14 2016 -1000
+
+    almost there
+
+[33mcommit d0f5ae0e08aa6a42543bc7c30ad419928719b8af[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Sun Jun 12 08:50:39 2016 -1000
+
+    adding baseurl
+
+[33mcommit c70dea9c55aa958acef65eadfe1e933ed962a86c[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Sun Jun 12 08:48:29 2016 -1000
+
+    Projects mostly working
+
+[33mcommit 571d7e869f7f9b61c9dce8647fda3d9c72465eb1[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Sat Jun 11 15:57:03 2016 -1000
+
+    resume is pretty much done.
+
+[33mcommit c327ed842abec928e7afa6bd1003843196984420[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Sat Jun 11 10:24:03 2016 -1000
+
+    Added work section
+
+[33mcommit 9f13eddc4e97cd3e7f59a1b4f3993e7289e71c9d[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Fri Jun 10 15:45:16 2016 -1000
+
+    Working away on resume.
+
+[33mcommit d0e203b16e2dbde241e39a8b6a51c1932e68b94d[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Fri Jun 10 10:37:23 2016 -1000
+
+    Starting conversion to json-based format.
+
+[33mcommit 84c84213a4b84e9a25c8a57662300ec713f7d1d0[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Fri Jun 10 10:11:59 2016 -1000
+
+    Minor improvements to bio.json
+
+[33mcommit 80eb93a6d2e692cd95723bf54f7eb891a71410f1[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Fri Jun 10 10:01:42 2016 -1000
+
+    Now can get bio.json from web. Not sure what to do with it.
+
+[33mcommit d494df2d6da1c89b538f2c1799afd81fac9445d9[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Fri Jun 10 09:55:08 2016 -1000
+
+    Fixes to bio.json
+
+[33mcommit 5f2f1ea3d944870430a13ab7d1fae24dab80da94[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Fri Jun 10 09:36:50 2016 -1000
+
+    Finished first version of bio.son
+
+[33mcommit 64e8673eaeee6da45e2b0176c6f30571b378e790[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Thu Jun 9 15:14:32 2016 -1000
+
+    Basic printing done
+
+[33mcommit a487716c8187b857691203f19f1ced1880cd96bf[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Thu Jun 9 14:43:39 2016 -1000
+
+    tweaks to responsive format.
+
+[33mcommit d7084f5bf761041824115acfc268edfe7d69115e[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Thu Jun 9 14:34:04 2016 -1000
+
+    bio done more or less
+
+[33mcommit 7df217d080257ecc325300c666031f0eb6ce3036[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Thu Jun 9 14:15:15 2016 -1000
+
+    Checkpoint the bio
+
+[33mcommit 488e7cc58c0d278a0c3b4b999eb9b0cfc1101910[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Thu Jun 9 06:48:36 2016 -1000
+
+    Tweaks to home page format; color spec improvements
+
+[33mcommit 348158e3d6e53f3cc4d373668fdf6fe58e866500[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Wed Jun 8 22:39:50 2016 -1000
+
+    Now using a locally generated, custom version of Semantic UI. That took far too long.
+
+[33mcommit 03f984aac0b22a0d1b3b917a5c2cf58e0ba69308[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Wed Jun 8 18:13:55 2016 -1000
+
+    The failed semantic-ui sass experiment
+
+[33mcommit bb1341b3e8a679327aa8a6ed7a0d9b8abe4b9db6[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Wed Jun 8 08:25:26 2016 -1000
+
+    Improved watt depot screen shot
+
+[33mcommit a6c5e7fa1cbf3949a21c40ed3bce8cc9a60a886c[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Wed Jun 8 08:19:03 2016 -1000
+
+    Made all images square.
+
+[33mcommit 5142ff2a90c51679ff7058c2875138e073ca175d[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Wed Jun 8 08:14:30 2016 -1000
+
+    project page pretty good.
+
+[33mcommit 7494e98938b819a445ec0f052452c506e812d056[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Tue Jun 7 09:16:44 2016 -1000
+
+    fix another broken link
+
+[33mcommit 608cb7865f3d89165c3409989cb833132c0690e7[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Tue Jun 7 09:14:23 2016 -1000
+
+    fix broken link
+
+[33mcommit 2fd900eb7b71d4f1d08450952fc384d714f9c954[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Tue Jun 7 09:13:44 2016 -1000
+
+    Progress on projects.
+
+[33mcommit 2c61237154d40da36f2cfcd8097b9c6a3921d7fc[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Tue Jun 7 08:03:07 2016 -1000
+
+    home page pretty good, starting on project page.
+
+[33mcommit 5774026e908c23ce4b948439c11e8dddb9f183a5[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Sun Jun 5 10:44:49 2016 -1000
+
+    Initial home page design started.
+
+[33mcommit bf984feddd073cf0831ff2aa584e2842e95341ab[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Sun Jun 5 08:51:56 2016 -1000
+
+    Barebones SUI
+
+[33mcommit f8e2070c710a3c3557f0c6bdb4c34c6149c3d765[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Wed Jun 1 16:06:37 2016 -1000
+
+    Preliminary readme
+
+[33mcommit ce4759bf31c7e7ddbc2fe2fb8b88e7c50b7a9186[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Wed Jun 1 15:43:11 2016 -1000
+
+    update .gitignore.
+
+[33mcommit 01f2c5b656e3392fec82b44365b09a226d4a7fed[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Wed Jun 1 15:42:23 2016 -1000
+
+    More derived file deletions.
+
+[33mcommit 96a989c30c5ae6e071028f09ea21925145286b77[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Wed Jun 1 15:41:09 2016 -1000
+
+    Deleting _site.
+
+[33mcommit 18184083a516fc2c6461a473664b801bfbd34658[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Wed Jun 1 15:39:09 2016 -1000
+
+    fixes
+
+[33mcommit bbcc83c4ea4fb5b9632edc9bb7e696ced9c51b71[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Wed Jun 1 15:35:32 2016 -1000
+
+    Commit vanilla jekyll site.
+
+[33mcommit 6ce01bda6f0eb486018eab64bc00f446df540be9[m
+Author: Philip Johnson <johnson@hawaii.edu>
+Date:   Wed Jun 1 15:27:12 2016 -1000
+
+    Initial commit
